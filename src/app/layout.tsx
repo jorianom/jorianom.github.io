@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "John Jairo Riaño Martinez | Portafolio",
   description:
-    "Portafolio de John Jairo Riaño, estudiante de Ingeniería de Sistemas y desarrollador especializado en tecnologías como Node.js, React y MongoDB.",
+    "Portafolio de John Jairo Riaño, ingeniero de Sistemas y Computación y desarrollador especializado en tecnologías como Node.js, React y MongoDB.",
   keywords: [
     "Desarrollador Web",
     "Portafolio",

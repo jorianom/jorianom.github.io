@@ -16,6 +16,7 @@ type EducationItem = {
     title: string;
     institution: string;
     status?: string;
+    certificate?: string;
 };
 
 type DiplomaItem = {
@@ -34,9 +35,10 @@ type DiplomaItem = {
 
 const education: EducationItem[] = [
     {
-        title: "Ingeniería de Sistemas y Computación",
+        title: "Ingeniero de Sistemas y Computación",
         institution: "Universidad Nacional de Colombia",
-        status: "En curso",
+        status: "Graduado · 2026",
+        certificate: "/certificates/diploma.pdf",
     },
 ];
 
@@ -148,12 +150,28 @@ export const Education = () => {
                                         <p className="text-xs text-slate-400 font-mono mt-1">
                                             {item.institution}
                                         </p>
-                                        {item.status && (
-                                            <span className="inline-flex items-center gap-1.5 mt-3 text-[10px] font-mono uppercase tracking-widest text-signal-green border border-signal-green/30 rounded-full px-3 py-0.5">
-                                                <span className="h-1.5 w-1.5 rounded-full bg-signal-green motion-safe:animate-pulse" />
-                                                {item.status}
-                                            </span>
-                                        )}
+                                        <div className="mt-3 flex flex-wrap items-center gap-3">
+                                            {item.status && (
+                                                <span className="inline-flex items-center gap-1.5 text-[10px] font-mono uppercase tracking-widest text-signal-green border border-signal-green/30 rounded-full px-3 py-0.5">
+                                                    <span className="h-1.5 w-1.5 rounded-full bg-signal-green" />
+                                                    {item.status}
+                                                </span>
+                                            )}
+                                            {item.certificate && (
+                                                <button
+                                                    onClick={() =>
+                                                        setViewer({
+                                                            title: item.title,
+                                                            src: item.certificate!,
+                                                        })
+                                                    }
+                                                    className="inline-flex min-h-11 items-center gap-1.5 rounded-md px-3 text-xs text-primary font-mono uppercase tracking-wider hover:bg-white/5 hover:text-white transition-colors cursor-pointer"
+                                                >
+                                                    <IoEyeOutline size={14} />
+                                                    Ver diploma
+                                                </button>
+                                            )}
+                                        </div>
                                     </div>
                                 </div>
                             </div>

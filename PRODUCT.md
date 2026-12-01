@@ -43,7 +43,7 @@ Content: Keep all existing sections. Improve wording/grammar/microcopy but do no
 
 - Project screenshots: /project_1.webp through /project_5.webp
 - Profile photo: /photo_.webp
-- Certificates: /certificates/analisis.pdf, /certificates/software.pdf
+- Certificates: /certificates/analisis.pdf, /certificates/software.pdf, /certificates/actions.pdf, /certificates/diploma.pdf
 - Credly badges API (with fallback data in Badge.tsx)
 - Real project URLs: gestorix.app, podium-academico.vercel.app, etc.
 - VS Code extension on Marketplace
