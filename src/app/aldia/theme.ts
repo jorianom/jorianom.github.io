@@ -22,6 +22,6 @@ export const BACKGROUND_GRADIENT = `linear-gradient(
 )`;
 
 export const PLAY_STORE_URL =
-  "https://play.google.com/store/apps/details?id=PACKAGE_ID_PENDIENTE";
+  "https://play.google.com/store/apps/details?id=com.aldia.app";
 
 export const CONTACT_EMAIL = "rianosoftware.dev@gmail.com";

@@ -23,7 +23,7 @@ const projects: Project[] = [
         description: "Aplicación móvil para el seguimiento de deudas personales desarrollada en Flutter y Dart.",
         outcome: "APK disponible para Android",
         stack: ["Flutter", "Dart"],
-        image: "/project_5.webp",
+        image: "/aldia.webp",
         url: "https://jorianom.me/aldia",
     },
     {
@@ -48,7 +48,7 @@ const projects: Project[] = [
         outcome: "Desplegada en producción",
         stack: ["Next.js", "Tailwind CSS"],
         image: "/project_3.webp",
-        url: "https://ecommerce-seed-house.vercel.app/",
+        url: "https://lacasadelasemilla.vercel.app/",
     },
 ]
 
