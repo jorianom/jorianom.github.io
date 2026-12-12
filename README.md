@@ -31,26 +31,24 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 ## Despliegue en GitHub Pages
 
-Este proyecto usa Next.js con exportación estática (`output: 'export'`). El código fuente vive en `master`; `gh-pages` contiene únicamente el sitio compilado que sirve GitHub Pages.
+Este proyecto usa Next.js con exportación estática (`output: 'export'`). El código fuente vive en `master` y GitHub Pages publica el sitio mediante **GitHub Actions**.
 
 ### Ramas
 
 | Rama | Contenido | Uso |
 |---|---|---|
 | `master` | `src/`, `public/`, configuración y documentación | Desarrollo y fuente de verdad |
-| `gh-pages` | `index.html`, `aldia/`, `_next/`, imágenes, `CNAME`, `.nojekyll` | Artefacto estático generado por el workflow |
 
-`gh-pages` es una rama huérfana: no comparte historial con `master` y no debe contener código fuente.
+No hay rama de despliegue: el sitio compilado se guarda como artefacto temporal del workflow.
 
 ### Flujo automático
 
 1. Trabaja y haz commit en `master`.
-2. Al hacer push a `master`, `.github/workflows/deploy.yml` instala dependencias, ejecuta `pnpm build` y publica `out/` en `gh-pages`.
-3. El workflow agrega `CNAME` (`jorianom.me`) y `.nojekyll`, y reemplaza el historial de `gh-pages` con un único commit (`force_orphan`).
-4. GitHub Pages publica desde `gh-pages` / (root) con la opción **Deploy from a branch**.
+2. Al hacer push a `master`, `.github/workflows/nextjs.yml` instala dependencias, ejecuta `pnpm build` y publica `out/` con las actions oficiales de GitHub Pages.
+3. GitHub Pages sirve el artefacto en `https://jorianom.me/`.
 
-No edites `gh-pages` a mano. Si necesitas reintentar un despliegue, usa **Re-run all jobs** en la pestaña **Actions**.
+Si necesitas reintentar un despliegue, usa **Re-run all jobs** en la pestaña **Actions**.
 
 ### Verificación
 
-En **Settings → Pages** debe estar seleccionado **Deploy from a branch**, rama `gh-pages`, carpeta `/(root)`. Si se cambia la fuente a **GitHub Actions**, hay que reemplazar este workflow por uno que use las actions oficiales de Pages.
+En **Settings → Pages** la fuente debe ser **GitHub Actions**. El dominio personalizado (`jorianom.me`) se configura en esa misma pantalla y se mantiene entre despliegues.
