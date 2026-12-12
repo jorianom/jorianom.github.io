@@ -176,7 +176,7 @@ export default function AldiaLanding() {
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src="/aldia.png"
+                  src="/aldia.webp"
                   alt="Captura de la app AlDía"
                   width={1080}
                   height={2400}
