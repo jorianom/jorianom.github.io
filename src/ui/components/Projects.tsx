@@ -50,6 +50,14 @@ const projects: Project[] = [
         image: "/project_3.webp",
         url: "https://lacasadelasemilla.vercel.app/",
     },
+    {
+        title: "Compra con Criterio",
+        description: "Catálogo editorial de productos con fichas revisadas, divulgación de afiliación y enlace directo al vendedor original.",
+        outcome: "Catálogo desplegado en Vercel",
+        stack: ["Next.js", "Vercel"],
+        image: "/compraconcriterio.webp",
+        url: "https://compraconcriterio.vercel.app/",
+    },
 ]
 
 export const Projects = () => {
